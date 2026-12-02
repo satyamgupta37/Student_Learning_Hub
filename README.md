@@ -18,9 +18,9 @@ The Student Learning Website is a simple educational website designed for studen
 - JavaScript – To add form validation and interactivity.
 
 ## Project Files
-- `index.html` – Main webpage.
-- `style.css` – Website styling.
-- `script.js` – JavaScript functionality.
+- index.html` – Main webpage.
+- style.css` – Website styling.
+- script.js` – JavaScript functionality.
 
 ## How to Run the Project
 1. Download or clone this repository.
